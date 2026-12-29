@@ -1,0 +1,40 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "\uF801": -1,
+        "\uF802": -2,
+        "\uF804": -4,
+        "\uF808": -8,
+        "\uF809": -16,
+        "\uF80A": -32,
+        "\uF80B": -64,
+        "\uF80C": -128,
+        "\uF821": 1,
+        "\uF822": 2,
+        "\uF824": 4,
+        "\uF828": 8
+      }
+    },
+    { "type": "bitmap", "file": "minecraft:font/nx/logo_tab.png",      "ascent": 16, "height": 20, "chars": ["\uE000"] },
+    { "type": "bitmap", "file": "minecraft:font/nx/icon_rank.png",     "ascent": 7,  "height": 8,  "chars": ["\uE001"] },
+    { "type": "bitmap", "file": "minecraft:font/nx/icon_bal.png",      "ascent": 7,  "height": 8,  "chars": ["\uE002"] },
+    { "type": "bitmap", "file": "minecraft:font/nx/icon_claims.png",   "ascent": 7,  "height": 8,  "chars": ["\uE003"] },
+    { "type": "bitmap", "file": "minecraft:font/nx/icon_quest.png",    "ascent": 7,  "height": 8,  "chars": ["\uE004"] },
+    { "type": "bitmap", "file": "minecraft:font/nx/icon_homes.png",    "ascent": 7,  "height": 8,  "chars": ["\uE005"] },
+    { "type": "bitmap", "file": "minecraft:font/nx/icon_online.png",   "ascent": 7,  "height": 8,  "chars": ["\uE006"] },
+    { "type": "bitmap", "file": "minecraft:font/nx/icon_ping.png",     "ascent": 7,  "height": 8,  "chars": ["\uE007"] },
+    { "type": "bitmap", "file": "minecraft:font/nx/icon_tps.png",      "ascent": 7,  "height": 8,  "chars": ["\uE008"] },
+    { "type": "bitmap", "file": "minecraft:font/nx/icon_world.png",    "ascent": 7,  "height": 8,  "chars": ["\uE009"] },
+    { "type": "bitmap", "file": "minecraft:font/nx/icon_time.png",     "ascent": 7,  "height": 8,  "chars": ["\uE00A"] },
+    { "type": "bitmap", "file": "minecraft:font/nx/logo_sb.png",       "ascent": 9,  "height": 11, "chars": ["\uE00B"] },
+    { "type": "bitmap", "file": "minecraft:font/nx/divider.png",       "ascent": 4,  "height": 4,  "chars": ["\uE00C"] },
+    { "type": "bitmap", "file": "minecraft:font/nx/badge_default.png", "ascent": 8,  "height": 9,  "chars": ["\uE010"] },
+    { "type": "bitmap", "file": "minecraft:font/nx/badge_vip.png",     "ascent": 8,  "height": 9,  "chars": ["\uE011"] },
+    { "type": "bitmap", "file": "minecraft:font/nx/badge_mvp.png",     "ascent": 8,  "height": 9,  "chars": ["\uE012"] },
+    { "type": "bitmap", "file": "minecraft:font/nx/badge_staff.png",   "ascent": 8,  "height": 9,  "chars": ["\uE013"] },
+    { "type": "bitmap", "file": "minecraft:font/nx/badge_admin.png",   "ascent": 8,  "height": 9,  "chars": ["\uE014"] },
+    { "type": "bitmap", "file": "minecraft:font/nx/badge_owner.png",   "ascent": 8,  "height": 9,  "chars": ["\uE015"] }
+  ]
+}
